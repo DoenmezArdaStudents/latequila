@@ -1503,3 +1503,102 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
     .about-stats { gap: 1rem; }
     .form-card, .res-info-card { padding: 1.5rem; }
 }
+
+/* ---------- SPEISEKARTE (aktuelle Karte) ---------- */
+.menu-item.no-img .menu-item-info { padding: 1rem 1.25rem; }
+.menu-item-nr {
+    display: inline-block;
+    min-width: 2.2rem;
+    color: var(--primary);
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.allergen-codes {
+    font-family: var(--font-body);
+    font-size: 0.62rem;
+    font-weight: 700;
+    color: var(--gray);
+    letter-spacing: 0.04em;
+    margin-left: 0.2rem;
+}
+.menu-item-price small { font-size: 0.7rem; font-weight: 400; }
+.menu-subsection-title {
+    font-family: var(--font-heading);
+    color: var(--primary);
+    font-size: 1.25rem;
+    margin: 2.5rem 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--border);
+}
+.menu-category-title + .menu-subsection-title { margin-top: 1rem; }
+.menu-subsection-sub { font-family: var(--font-body); font-size: 0.85rem; color: var(--gray); font-weight: 400; }
+.allergen-note { margin-top: 2rem; font-size: 0.8rem; color: var(--gray); }
+
+.drink-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.5rem;
+    align-items: start;
+}
+.drink-card {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 1.4rem 1.5rem;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    border-left: 3px solid var(--gold);
+}
+.drink-card h3 {
+    font-family: var(--font-heading);
+    color: var(--primary);
+    font-size: 1.15rem;
+    margin-bottom: 0.9rem;
+}
+.price-row {
+    display: grid;
+    grid-template-columns: 1fr repeat(var(--cols, 1), 4.2rem);
+    gap: 0.5rem;
+    align-items: baseline;
+    padding: 0.4rem 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.08);
+}
+.price-row:last-child { border-bottom: none; }
+.drink-card.cols-2 { --cols: 2; }
+.drink-card.cols-3 { --cols: 3; }
+.price-row .drink-name { font-size: 0.92rem; }
+.price-row .drink-name small { display: block; font-size: 0.75rem; color: var(--gray); font-weight: 400; font-family: var(--font-body); }
+.price-row .drink-price { text-align: right; font-size: 0.9rem; white-space: nowrap; }
+.price-head { font-size: 0.72rem; font-weight: 700; color: var(--gray); text-transform: none; letter-spacing: 0.05em; border-bottom: 1px solid var(--border); }
+.price-head span { text-align: right; }
+
+.allergen-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+.allergen-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 0.75rem 1rem;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    font-size: 0.9rem;
+}
+.allergen-letter {
+    width: 2rem; height: 2rem;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+}
+.allergen-disclaimer { font-size: 0.82rem; color: var(--gray); line-height: 1.6; padding-left: 1.2rem; list-style: disc; }
+
+@media (max-width: 480px) {
+    .drink-cards { grid-template-columns: 1fr; }
+    .price-row { grid-template-columns: 1fr repeat(var(--cols, 1), 3.6rem); }
+}

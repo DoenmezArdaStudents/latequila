@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Speisekarte | La Tequila Restaurant</title>
-    <meta name="description" content="Entdecken Sie unsere authentische mexikanische Speisekarte – Tacos, Burritos, Enchiladas, frische Guacamole und handgemachte Margaritas.">
+    <meta name="description" content="Die aktuelle Speise- und Getränkekarte von La Tequila – Cocina de México: Suppen, Salate, Burritos, Tortillas, Tacos, Fajitas, Ofenkartoffeln, Steaks, Desserts, Cocktails und mehr.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,493 +64,1095 @@
 
             <!-- Tabs -->
             <div class="menu-tabs reveal">
-                <button class="menu-tab active" data-target="vorspeisen">
-                    <i class="fas fa-drumstick-bite"></i> Vorspeisen
+                <button class="menu-tab active" data-target="suppen">
+                    <i class="fas fa-bowl-food"></i> Suppen &amp; Vorspeisen
                 </button>
-                <button class="menu-tab" data-target="tacos">
-                    🌮 Tacos
+                <button class="menu-tab" data-target="salate">
+                    <i class="fas fa-leaf"></i> Salate &amp; Pasta
                 </button>
-                <button class="menu-tab" data-target="burritos">
-                    🌯 Burritos &amp; Enchiladas
+                <button class="menu-tab" data-target="tortillas">
+                    <i class="fas fa-pepper-hot"></i> Burritos, Tortillas &amp; Tacos
                 </button>
-                <button class="menu-tab" data-target="hauptgerichte">
-                    <i class="fas fa-utensils"></i> Hauptgerichte
+                <button class="menu-tab" data-target="patatas">
+                    <i class="fas fa-fire"></i> Ofenkartoffeln
+                </button>
+                <button class="menu-tab" data-target="especial">
+                    <i class="fas fa-drumstick-bite"></i> Especial &amp; Steaks
                 </button>
                 <button class="menu-tab" data-target="desserts">
                     <i class="fas fa-ice-cream"></i> Desserts
                 </button>
                 <button class="menu-tab" data-target="getraenke">
-                    <i class="fas fa-cocktail"></i> Getränke &amp; Cocktails
+                    <i class="fas fa-cocktail"></i> Getränke
+                </button>
+                <button class="menu-tab" data-target="allergene">
+                    <i class="fas fa-circle-info"></i> Allergene
                 </button>
             </div>
 
-            <!-- ---- VORSPEISEN ---- -->
-            <div class="menu-category active reveal" id="vorspeisen">
-                <h2 class="menu-category-title">Vorspeisen · Entradas</h2>
-                <p class="menu-category-desc">Starten Sie Ihren Abend mit unseren frisch zubereiteten mexikanischen Vorspeisen.</p>
-
+            <!-- ---- SUPPEN &AMP; VORSPEISEN ---- -->
+            <div class="menu-category active reveal" id="suppen">
+                <h2 class="menu-category-title">Suppen &amp; Vorspeisen</h2>
+                <h3 class="menu-subsection-title">Sopas &amp; Suppen</h3>
                 <div class="menu-items-grid">
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=200&q=80"
-                            alt="Guacamole" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">101</span>Sopa de Azteka <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 5,20</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-veg">Vegan</span>
-                                <span class="menu-badge badge-fav">Bestseller</span>
-                            </div>
+                            <p class="menu-item-desc">Tomatensuppe mit Tacos, Avocado, Käse</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&w=200&q=80"
-                            alt="Nachos" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">102</span>Sopa de Mais</h4>
+                                <span class="menu-item-price">€ 5,20</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-fav">Beliebt</span>
-                            </div>
+                            <p class="menu-item-desc">Maiscremesuppe</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Vorspeise" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">103</span>Sopa de Pollo</h4>
+                                <span class="menu-item-price">€ 5,50</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-hot">Scharf</span>
-                            </div>
+                            <p class="menu-item-desc">Hühnersuppe mit Gemüse</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=200&q=80"
-                            alt="Vorspeise" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">104</span>Sopa de Ajo <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 5,20</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-new">Neu</span>
+                            <p class="menu-item-desc">Knoblauchcremesuppe</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">105</span>Broccoli Cremesuppe <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 5,20</span>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- ---- TACOS ---- -->
-            <div class="menu-category" id="tacos">
-                <h2 class="menu-category-title">Tacos</h2>
-                <p class="menu-category-desc">Handgemachte Maistortillas, täglich frisch – belegt mit den besten Zutaten.</p>
-
+                <h3 class="menu-subsection-title">Entremeses &amp; Vorspeisen</h3>
                 <div class="menu-items-grid">
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Taco" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[TACO NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">51</span>Pan de Ajo <sup class="allergen-codes" title="Allergene">A,C,G</sup></h4>
+                                <span class="menu-item-price">€ 3,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Saucen, Beilagen]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-fav">Bestseller</span>
-                            </div>
+                            <p class="menu-item-desc">Knoblauchbrot</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Taco" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[TACO NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">52</span>Nachos <sup class="allergen-codes" title="Allergene">C,G,M</sup></h4>
+                                <span class="menu-item-price">€ 5,50</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Saucen, Beilagen]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-hot">Scharf</span>
-                            </div>
+                            <p class="menu-item-desc">Tortillachips mit verschiedenen Saucen</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Taco Vegetarisch" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[TACO NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">53</span>Nachos al Horno con Queso <sup class="allergen-codes" title="Allergene">C,G,M</sup></h4>
+                                <span class="menu-item-price">€ 6,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Saucen, Beilagen]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-veg">Vegetarisch</span>
-                            </div>
+                            <p class="menu-item-desc">Nachos, Käse überbacken mit verschiedenen Saucen</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Taco" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[TACO NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">54</span>Corn on the Cob</h4>
+                                <span class="menu-item-price">€ 4,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Saucen, Beilagen]</p>
-                        </div>
-                    </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Taco" loading="lazy">
-                        <div class="menu-item-info">
-                            <div class="menu-item-header">
-                                <h4>[TACO NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
-                            </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Saucen, Beilagen]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-new">Neu</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Taco" loading="lazy">
-                        <div class="menu-item-info">
-                            <div class="menu-item-header">
-                                <h4>[TACO NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
-                            </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Saucen, Beilagen]</p>
+                            <p class="menu-item-desc">Gegrillte Maiskolben mit Kräuterbutter</p>
                         </div>
                     </div>
                 </div>
+                <p class="allergen-note">Allergenkennzeichnung (A–R) siehe Reiter „Allergene“.</p>
             </div>
-
-            <!-- ---- BURRITOS & ENCHILADAS ---- -->
-            <div class="menu-category" id="burritos">
-                <h2 class="menu-category-title">Burritos &amp; Enchiladas</h2>
-                <p class="menu-category-desc">Großzügig gefüllt, satt und zufrieden – unsere Klassiker für den großen Hunger.</p>
-
+            <!-- ---- SALATE &AMP; PASTA ---- -->
+            <div class="menu-category" id="salate">
+                <h2 class="menu-category-title">Salate &amp; Pasta</h2>
+                <h3 class="menu-subsection-title">Insalata &amp; Salate</h3>
                 <div class="menu-items-grid">
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=200&q=80"
-                            alt="Burrito" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[BURRITO NAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
+                                <h4><span class="menu-item-nr">71</span>Insalata Verde <sup class="allergen-codes" title="Allergene">C,G,M</sup></h4>
+                                <span class="menu-item-price">€ 5,20</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Sauce, Beilagen]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-fav">Bestseller</span>
-                            </div>
+                            <p class="menu-item-desc">Verschiedener Blattsalat mit Hausdressing</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=200&q=80"
-                            alt="Burrito" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[BURRITO NAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
+                                <h4><span class="menu-item-nr">72</span>Insalata Mista <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 6,20</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Sauce, Beilagen]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-veg">Vegetarisch</span>
-                            </div>
+                            <p class="menu-item-desc">Gemischter Salat mit Hausdressing</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=200&q=80"
-                            alt="Enchiladas" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[ENCHILADA NAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
+                                <h4><span class="menu-item-nr">73</span>Tomaten Salat</h4>
+                                <span class="menu-item-price">€ 6,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Sauce, Beilagen]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-hot">Scharf</span>
-                            </div>
+                            <p class="menu-item-desc">Tomatensalat mit Zwiebel und Essig-Öl</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=200&q=80"
-                            alt="Enchiladas" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[ENCHILADA NAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
+                                <h4><span class="menu-item-nr">74</span>Insalata Pollo Empanado <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 12,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Füllung, Sauce, Beilagen]</p>
+                            <p class="menu-item-desc">Gemischter Salat mit gebackenen Hühnerstreifen und Essig, Öl</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">75</span>Insalata Taco <sup class="allergen-codes" title="Allergene">A,G,M</sup></h4>
+                                <span class="menu-item-price">€ 12,90</span>
+                            </div>
+                            <p class="menu-item-desc">Blattsalat mit gebratenem Hühnerfilet auf Chilisauce mit Maistaco und Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">76</span>Insalata Carne <sup class="allergen-codes" title="Allergene">A,G,M</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gemischter Salat mit Rucola und Rinderfiletstreifen, Essig, Öl</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">78</span>Insalata de Gambe <sup class="allergen-codes" title="Allergene">B</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gegrillte Scampi ohne Schale auf Blattsalat und Essig, Öl</p>
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- ---- HAUPTGERICHTE ---- -->
-            <div class="menu-category" id="hauptgerichte">
-                <h2 class="menu-category-title">Hauptgerichte · Platos Principales</h2>
-                <p class="menu-category-desc">Herzhafte mexikanische Gerichte für Genießer – direkt aus unserer Küche auf Ihren Tisch.</p>
-
+                <h3 class="menu-subsection-title">Pastas</h3>
                 <div class="menu-items-grid">
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Hauptgericht" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
+                                <h4><span class="menu-item-nr">61</span>Filete de Pollo con Macarrones <sup class="allergen-codes" title="Allergene">C,G,M</sup></h4>
+                                <span class="menu-item-price">€ 14,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-fav">Chef's Favorit</span>
+                            <p class="menu-item-desc">Hühnerfilet mit Penne in Rahmsauce mit Gemüse und Salat</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">62</span>Rodajas de Pollo <sup class="allergen-codes" title="Allergene">C,G,M</sup></h4>
+                                <span class="menu-item-price">€ 14,90</span>
+                            </div>
+                            <p class="menu-item-desc">Geschnetzeltes vom Huhn mit Paprika, Zwiebel, Tomaten, Makkaroni mit Chilisauce oder Rahmsauce und Salat</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">63</span>Rodajas de Cerdo con Macarrones <sup class="allergen-codes" title="Allergene">C,G,M</sup></h4>
+                                <span class="menu-item-price">€ 14,90</span>
+                            </div>
+                            <p class="menu-item-desc">Geschnetzeltes vom Schwein mit Paprika, Zwiebel, Tomaten, Makkaroni mit Chilisauce oder Rahmsauce und Salat</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">64</span>Rodajas de Carne de Vaco <sup class="allergen-codes" title="Allergene">C,G,M</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Geschnetzeltes vom Rind mit Paprika, Zwiebel, Tomaten, Makkaroni mit Chilisauce oder Rahmsauce und Salat</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">65</span>Cacerola del Chef <sup class="allergen-codes" title="Allergene">A,F,G,O</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gebratene Hühnerfiletstreifen mit Perlzwiebeln, Paprika, frischen Champignons in Chilirahmsauce und Makkaroni</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">66</span>Pollo en Salsa de Curry <sup class="allergen-codes" title="Allergene">A,C,F,G,M</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Geschnetzeltes vom Huhn mit Curryrahmsauce mit Zwiebel, Ananas, Makkaroni</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="allergen-note">Allergenkennzeichnung (A–R) siehe Reiter „Allergene“.</p>
+            </div>
+            <!-- ---- BURRITOS, TORTILLAS &AMP; TACOS ---- -->
+            <div class="menu-category" id="tortillas">
+                <h2 class="menu-category-title">Burritos, Tortillas &amp; Tacos</h2>
+                <h3 class="menu-subsection-title">Burritos</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">55</span>Burrito de Pollo <sup class="allergen-codes" title="Allergene">A</sup></h4>
+                                <span class="menu-item-price">€ 10,90</span>
+                            </div>
+                            <p class="menu-item-desc">Tortilla mit Hühnerfilet, Salat, Paprika, Zwiebel, Tomaten, Avocadosauce und Salatgarnitur, Limette</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">56</span>Burrito de Queso <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 9,90</span>
+                            </div>
+                            <p class="menu-item-desc">Tortilla mit Schafskäse, Salat, Paprika, Zwiebel, Tomaten, Avocadosauce und Salatgarnitur, Limette</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">57</span>Burrito de Carne <sup class="allergen-codes" title="Allergene">A</sup></h4>
+                                <span class="menu-item-price">€ 12,90</span>
+                            </div>
+                            <p class="menu-item-desc">Tortilla mit Rinderfiletstreifen, Salat, Paprika, Zwiebel, Tomaten, Chilisauce und Salatgarnitur, Limette</p>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="menu-subsection-title">Tortilla <span class="menu-subsection-sub">– Das Brot des Mexikaners</span></h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">91</span>Tortilla Queso <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 11,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">92</span>Tortilla con Pollo <sup class="allergen-codes" title="Allergene">A</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Hühnerfiletstreifen in Chilisauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">93</span>Tortilla con Pollo Gratina <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Hühnerfiletstreifen, Chilisauce und mit Käse überbacken</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">94</span>Tortilla Chicken <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Hühnerfilet, Broccoli, Rahmsauce mit Käse überbacken</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">95</span>Tortilla con Carne de Vacuno <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Rinderfiletspitzen und Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">96</span>Tortilla La Tequila Special Sampler <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 19,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gemüse, Rinderfiletspitzen, Hühnerfiletstreifen, Chili- &amp; Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">97</span>Tortilla con Pork e Manzo <sup class="allergen-codes" title="Allergene">A</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Filetstreifen vom Schwein und Rind, grüne Bohnen, Paprika, Tomatenscheibe, Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">98</span>Tortilla Shrimply the Best <sup class="allergen-codes" title="Allergene">A,B,O,R,G</sup></h4>
+                                <span class="menu-item-price">€ 17,90</span>
+                            </div>
+                            <p class="menu-item-desc">Shrimps, Gemüse, Rahmsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">99</span>Tortilla con Gamberetti <sup class="allergen-codes" title="Allergene">A,B,G</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Riesengarnelen, Gemüse, Rahmsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">100</span>Quesadilla <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Tortilla gefüllt mit Paprika, Zwiebel, Huhn, Knoblauch und Mozzarella</p>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="menu-subsection-title">Taco's Maisschale</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">151</span>Tacos con Queso</h4>
+                                <span class="menu-item-price">€ 11,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">152</span>Taco con Pollo</h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Hühnerfiletstreifen in Chilisauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">153</span>Taco a la Tequila Special Sampler</h4>
+                                <span class="menu-item-price">€ 19,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gemüse, Rinderfiletspitzen, Hühnerfiletstreifen, Chili- &amp; Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">154</span>Taco con Carne de Vacuno</h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Rinderfiletspitzen und Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">155</span>Taco con Pork e Manzo</h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Filetstreifen vom Schwein und Rind, grüne Bohnen, Paprika, Tomatenscheiben, Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">156</span>Taco Shrimply the Best <sup class="allergen-codes" title="Allergene">B,G</sup></h4>
+                                <span class="menu-item-price">€ 17,90</span>
+                            </div>
+                            <p class="menu-item-desc">Shrimps, Gemüse, Rahmsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">157</span>Taco con Gamberetti <sup class="allergen-codes" title="Allergene">B,G</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Riesengarnelen, Gemüse, Rahmsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">158</span>Chili con Carne <sup class="allergen-codes" title="Allergene">A</sup></h4>
+                                <span class="menu-item-price">€ 13,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mexikanischer Eintopf mit Tortillas und 1 Stk. Taco</p>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="menu-subsection-title">Fajitas</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">121</span>Fajitas con Carne Vacuno <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Rinderfiletspitzen, gebratene Paprika, Tomaten und Dreiersauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">122</span>Fajitas con Pollo <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Hühnerfilet, gebratene Paprika, Tomaten und Dreiersauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">123</span>Fajitas La Tequila Sampler <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 19,90</span>
+                            </div>
+                            <p class="menu-item-desc">Rinderfilet und Hühnerfilet, gebratene Paprika, Tomaten und Dreiersauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">124</span>Fajita Burritos de Pollo <sup class="allergen-codes" title="Allergene">A,G</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Tortilla mit Hühnerfilet, Paprika, Zwiebel, Mais, Reis, Chilisauce, Joghurtsauce und Käse überbacken</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="allergen-note">Allergenkennzeichnung (A–R) siehe Reiter „Allergene“.</p>
+            </div>
+            <!-- ---- OFENKARTOFFELN ---- -->
+            <div class="menu-category" id="patatas">
+                <h2 class="menu-category-title">Ofenkartoffeln</h2>
+                <h3 class="menu-subsection-title">Mexican Patatas <span class="menu-subsection-sub">– Ofenkartoffeln</span></h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">132</span>Patata con Verdura <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 11,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse und Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">133</span>Patata con Verdura Gratina <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 13,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Joghurtsauce und Käse überbacken</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">134</span>Patata con Queso <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 11,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">135</span>Patata con Pollo <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Hühnerfiletstreifen in Chilisauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">136</span>Patata con Pollo Gratina <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Hühnerfiletstreifen in Chilisauce, Käse überbacken</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">137</span>Patata con Carne de Vacuno <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Mit verschiedenem Gemüse, Rinderfiletstreifen, Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">138</span>Patata La Tequila Sampler <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 19,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gemüse, Rinderfiletspitzen, Hühnerbruststreifen, Chili- und Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">139</span>Chicken Patata <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Hühnerfilet, Broccoli, Rahmsauce und mit Käse überbacken</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">140</span>Patata con Pork e Manzo <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Filetstreifen vom Schwein und Rind, grüne Bohnen, Paprika, Tomatenscheiben, Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">141</span>Patata con Gamberetti <sup class="allergen-codes" title="Allergene">B,G</sup></h4>
+                                <span class="menu-item-price">€ 18,90</span>
+                            </div>
+                            <p class="menu-item-desc">Riesengarnelen, Gemüse, Rahmsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">142</span>Shrimply the Best Patata <sup class="allergen-codes" title="Allergene">B,G</sup></h4>
+                                <span class="menu-item-price">€ 17,90</span>
+                            </div>
+                            <p class="menu-item-desc">Shrimps, Gemüse, Rahmsauce</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="allergen-note">Allergenkennzeichnung (A–R) siehe Reiter „Allergene“.</p>
+            </div>
+            <!-- ---- ESPECIAL &AMP; STEAKS ---- -->
+            <div class="menu-category" id="especial">
+                <h2 class="menu-category-title">Especial &amp; Steaks</h2>
+                <h3 class="menu-subsection-title">Especial</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">160</span>Chicken Nuggets 8 Stk. <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 9,90</span>
+                            </div>
+                            <p class="menu-item-desc">Nuggets mit Pommes</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">161</span>Alitas de Pollo <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gegrillte Hühnerflügel, Gemüse, Steak Pommes mit Chili- und Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">162</span>Cajun Style Ribs <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gegrillte Ripperl, Potato Wedges, Chili- &amp; Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">163</span>Ribs and Wings <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 17,90</span>
+                            </div>
+                            <p class="menu-item-desc">Ripperl, Hühnerflügel, Steak Pommes, Chili- &amp; Joghurtsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">164</span>Mexikanische Platte (ab 2 Personen) <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 28,90<small> p. P.</small></span>
+                            </div>
+                            <p class="menu-item-desc">Verschiedene Fleischsorten, Ripperl, Hühnerflügel, Salatgarnitur, Ofenkartoffel, Gemüse und drei verschiedene Saucen</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">165</span>Tex-Mex-Platte (ab 2 Personen) <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 29,90<small> p. P.</small></span>
+                            </div>
+                            <p class="menu-item-desc">Gebratene Filetstreifen vom Huhn, Schwein, Rind, Salatgarnitur, Potato Wedges, Gemüse und drei verschiedene Saucen</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">166</span>Grillteller <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 29,90</span>
+                            </div>
+                            <p class="menu-item-desc">Gebratene Filetstreifen vom Huhn, Schwein, Rind, Salatgarnitur, Potato Wedges, Gemüse und drei verschiedene Saucen</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">167</span>Chuleta de Cordero <sup class="allergen-codes" title="Allergene">A,F,G,M</sup></h4>
+                                <span class="menu-item-price">€ 22,90</span>
+                            </div>
+                            <p class="menu-item-desc">Lammkotelett mit gegrilltem Gemüse, Tortilla, Bratkartoffel und Salat</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">168</span>Albóndigas de Barbacoa <sup class="allergen-codes" title="Allergene">A,F,G,M,H,C</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">6 Stk. Fleischlaibchen mit Pommes und Salatgarnitur</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">169</span>Pinchos de Pollo <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">2 Stk. Hühnerspieß, Bratkartoffeln, mexikanisches Gemüse</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">170</span>Pollo a la Parilla <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 15,90</span>
+                            </div>
+                            <p class="menu-item-desc">Hühnerfilet, Cremegemüse, Bratkartoffel und 1 Stk. Tortilla</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">185</span>Pollo Desmenuzado con Arroz <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Geschnetzeltes vom Huhn mit Reis, Pommes und Salatgarnitur</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">186</span>Cerdo Desmenuzado con Arroz <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 16,90</span>
+                            </div>
+                            <p class="menu-item-desc">Geschnetzeltes vom Schwein mit Reis, Pommes und Salatgarnitur</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">187</span>Mexican Burger <sup class="allergen-codes" title="Allergene">A,F,G</sup></h4>
+                                <span class="menu-item-price">€ 13,90</span>
+                            </div>
+                            <p class="menu-item-desc">Burger mit grünem Salat, spezieller scharfer Sauce, Mais, Champignons, gerösteten Zwiebeln, Käse und Potato Wedges</p>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="menu-subsection-title">Steaks</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">171</span>Steak Sandwich <sup class="allergen-codes" title="Allergene">A,G,M</sup></h4>
+                                <span class="menu-item-price">€ 24,90</span>
+                            </div>
+                            <p class="menu-item-desc">Beefsteak auf Toast, mit Salatgarnitur</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">172</span>Filetsteak (220 g) <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 30,90</span>
+                            </div>
+                            <p class="menu-item-desc">Rinderfilet mit Ofenkartoffel, mexikanischem Gemüse mit Pfeffersauce und Kräuterbutter</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">173</span>Schweinerückensteak (200 g) <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 22,90</span>
+                            </div>
+                            <p class="menu-item-desc">Schweinefilet mit Steak Pommes und Champignonsauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">174</span>Señorita Steak (180 g) <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 25,90</span>
+                            </div>
+                            <p class="menu-item-desc">Rinderfilet mit Reis, Avocadosauce und Kräuterbutter</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">175</span>Beefsteak (220 g)</h4>
+                                <span class="menu-item-price">€ 30,90</span>
+                            </div>
+                            <p class="menu-item-desc">Rinderfilet mit Steak Pommes, Gemüse und Pfeffersauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">176</span>Surf and Turf (180 g) <sup class="allergen-codes" title="Allergene">B</sup></h4>
+                                <span class="menu-item-price">€ 34,90</span>
+                            </div>
+                            <p class="menu-item-desc">Rinderfilet mit Reis, 4 Stk. Riesengarnelen, Chilisauce und Gemüse</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">177</span>La Tequila Steak (400 g) <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 43,90</span>
+                            </div>
+                            <p class="menu-item-desc">Rinderfilet mit Ofenkartoffel, Gemüse, Pfeffersauce und Kräuterbutter</p>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">178</span>Extra Saucen <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 3,00</span>
+                            </div>
+                            <p class="menu-item-desc">Pfeffersauce, Knoblauchsauce, Chilisauce, Avocadosauce oder Blauschimmelkäsesauce</p>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="menu-subsection-title">Beilagen</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Bratkartoffeln <sup class="allergen-codes" title="Allergene">A,C,G</sup></h4>
+                                <span class="menu-item-price">€ 4,50</span>
                             </div>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=200&q=80"
-                            alt="Hauptgericht" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
-                            </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                        </div>
-                    </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=200&q=80"
-                            alt="Hauptgericht" loading="lazy">
-                        <div class="menu-item-info">
-                            <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
-                            </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-veg">Vegetarisch</span>
-                                <span class="menu-badge badge-new">Neu</span>
+                                <h4>Ofenkartoffeln <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 4,50</span>
                             </div>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&w=200&q=80"
-                            alt="Hauptgericht" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[GERICHTNAME]</h4>
-                                <span class="menu-item-price">[€ XX,XX]</span>
+                                <h4>Reis, Gemüse <sup class="allergen-codes" title="Allergene">A</sup></h4>
+                                <span class="menu-item-price">€ 4,50</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Gerichts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-hot">Scharf</span>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Tortilla, Tacos (3 Stk.) <sup class="allergen-codes" title="Allergene">A</sup></h4>
+                                <span class="menu-item-price">€ 4,50</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Potato Wedges <sup class="allergen-codes" title="Allergene">A,C,G</sup></h4>
+                                <span class="menu-item-price">€ 4,50</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Steak Pommes</h4>
+                                <span class="menu-item-price">€ 4,50</span>
                             </div>
                         </div>
                     </div>
                 </div>
+                <p class="allergen-note">Allergenkennzeichnung (A–R) siehe Reiter „Allergene“.</p>
             </div>
-
             <!-- ---- DESSERTS ---- -->
             <div class="menu-category" id="desserts">
-                <h2 class="menu-category-title">Desserts · Postres</h2>
-                <p class="menu-category-desc">Der süße Abschluss Ihres mexikanischen Genusserlebnisses.</p>
-
+                <h2 class="menu-category-title">Desserts</h2>
+                <h3 class="menu-subsection-title">Dessert</h3>
                 <div class="menu-items-grid">
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=200&q=80"
-                            alt="Dessert" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[DESSERT NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">181</span>Crepas con Piña <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 7,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Desserts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-fav">Hausgemacht</span>
-                            </div>
+                            <p class="menu-item-desc">Palatschinken mit Kokoseis, frischer Ananas, Schlagobers mit Erdbeersauce</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=200&q=80"
-                            alt="Dessert" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[DESSERT NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">182</span>Eispalatschinken <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 6,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Desserts]</p>
+                            <p class="menu-item-desc">Mit Vanilleeis, Schokosauce und Schlagobers</p>
                         </div>
                     </div>
-
-                    <div class="menu-item">
-                        <img class="menu-item-img"
-                            src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=200&q=80"
-                            alt="Dessert" loading="lazy">
+                    <div class="menu-item no-img">
                         <div class="menu-item-info">
                             <div class="menu-item-header">
-                                <h4>[DESSERT NAME]</h4>
-                                <span class="menu-item-price">[€ X,XX]</span>
+                                <h4><span class="menu-item-nr">183</span>Mohr im Hemd <sup class="allergen-codes" title="Allergene">G</sup></h4>
+                                <span class="menu-item-price">€ 6,90</span>
                             </div>
-                            <p class="menu-item-desc">[Beschreibung – Zutaten und Besonderheit des Desserts]</p>
-                            <div class="menu-item-badges">
-                                <span class="menu-badge badge-veg">Vegetarisch</span>
-                            </div>
+                            <p class="menu-item-desc">Mit Vanilleeis, Schokosauce und Schlagobers</p>
                         </div>
+                    </div>
+                    <div class="menu-item no-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4><span class="menu-item-nr">184</span>Panna Cotta</h4>
+                                <span class="menu-item-price">€ 6,90</span>
+                            </div>
+                            <p class="menu-item-desc">Oberspudding mit Waldbeersauce</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="allergen-note">Allergenkennzeichnung (A–R) siehe Reiter „Allergene“.</p>
+            </div>
+            <!-- ---- GETRÄNKE ---- -->
+            <div class="menu-category" id="getraenke">
+                <h2 class="menu-category-title">Getränke · Bebidas</h2>
+                <p class="menu-category-desc">Von Kaffee und Cocktails bis Bier, Wein und Tequila.</p>
+                <div class="drink-cards">
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-mug-hot"></i> Kaffee und Tee</h3>
+                        <div class="price-row"><span class="drink-name">Espresso</span><span class="drink-price">€ 3,00</span></div>
+                        <div class="price-row"><span class="drink-name">Espresso Doppio</span><span class="drink-price">€ 3,80</span></div>
+                        <div class="price-row"><span class="drink-name">Verlängerter</span><span class="drink-price">€ 3,30</span></div>
+                        <div class="price-row"><span class="drink-name">Cappuccino</span><span class="drink-price">€ 3,80</span></div>
+                        <div class="price-row"><span class="drink-name">Café Latte</span><span class="drink-price">€ 4,20</span></div>
+                        <div class="price-row"><span class="drink-name">Mex. Cortado<small>Espresso mit Tequila, Kahlua, Rohrzucker und Schlagobers</small></span><span class="drink-price">€ 6,50</span></div>
+                        <div class="price-row"><span class="drink-name">Espresso con Baileys</span><span class="drink-price">€ 6,50</span></div>
+                        <div class="price-row"><span class="drink-name">Heiße Schokolade</span><span class="drink-price">€ 3,80</span></div>
+                        <div class="price-row"><span class="drink-name">Heiße Schokolade mit Schlagobers</span><span class="drink-price">€ 4,20</span></div>
+                        <div class="price-row"><span class="drink-name">Tee, verschiedene Sorten</span><span class="drink-price">€ 3,20</span></div>
+                        <div class="price-row"><span class="drink-name">Tee, verschiedene Sorten mit Zitrone</span><span class="drink-price">€ 3,50</span></div>
+                        <div class="price-row"><span class="drink-name">Tee mit Rum</span><span class="drink-price">€ 5,20</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-cocktail"></i> Cocktails &amp; Dreams</h3>
+                        <div class="price-row"><span class="drink-name">Haus Cocktail<small>Surprise</small></span><span class="drink-price">€ 11,90</span></div>
+                        <div class="price-row"><span class="drink-name">Piña Colada<small>Bacardi, Coruba, Orangen, Ananas, Kokos, Sahne, Zitrone</small></span><span class="drink-price">€ 10,50</span></div>
+                        <div class="price-row"><span class="drink-name">Swimming Pool<small>Bacardi, Wodka, Orangen, Kokos, Ananas, Blue Curacao, Sahne</small></span><span class="drink-price">€ 10,90</span></div>
+                        <div class="price-row"><span class="drink-name">Mexican Colada<small>Tequila, Batida de Coco, Orangen, Ananas, Kokos</small></span><span class="drink-price">€ 10,50</span></div>
+                        <div class="price-row"><span class="drink-name">Tequila Sunrise<small>Tequila, Orangen, Grenadine, Zitrone</small></span><span class="drink-price">€ 10,90</span></div>
+                        <div class="price-row"><span class="drink-name">Sex on the Beach<small>Gin, Amaretto, Cherry Brandy, Orangen, Ananas, Cranberry</small></span><span class="drink-price">€ 10,90</span></div>
+                        <div class="price-row"><span class="drink-name">Mai Tai<small>Bacardi, Coruba, Ananas, Apricot Brandy, Mandel, Granatapfel, Zitrone</small></span><span class="drink-price">€ 11,90</span></div>
+                        <div class="price-row"><span class="drink-name">Caipirinha<small>Cachaça, Limetten, Rohrzucker</small></span><span class="drink-price">€ 10,50</span></div>
+                        <div class="price-row"><span class="drink-name">Mojito<small>Havana 3 J., Limetten, Rohrzucker, Soda, Minze</small></span><span class="drink-price">€ 10,50</span></div>
+                        <div class="price-row"><span class="drink-name">Cuba Libre<small>Havana 3 J., Coca-Cola, Limetten</small></span><span class="drink-price">€ 10,50</span></div>
+                        <div class="price-row"><span class="drink-name">Long Island Iced Tea<small>Bacardi, Wodka, Gin, Tequila, Triple Sec, Cola, Zitrone</small></span><span class="drink-price">€ 13,90</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-glass-water"></i> Alkoholfreie Cocktails</h3>
+                        <div class="price-row"><span class="drink-name">Virgin Colada<small>Ananas, Kokos, Orange, Sahne, Zitrone</small></span><span class="drink-price">€ 6,90</span></div>
+                        <div class="price-row"><span class="drink-name">Coconut Kiss<small>Orange, Mango, Kokos, Zitrone, Sahne</small></span><span class="drink-price">€ 6,90</span></div>
+                        <div class="price-row"><span class="drink-name">Red Coconut<small>Orange, Erdbeere, Sahne, Kokos, Zitrone</small></span><span class="drink-price">€ 6,90</span></div>
+                        <div class="price-row"><span class="drink-name">Speedy Gonzales<small>Orange, Banane, Blue Curacao, Sahne, Zitrone</small></span><span class="drink-price">€ 6,90</span></div>
+                    </div>
+                    <div class="drink-card cols-3">
+                        <h3><i class="fas fa-beer-mug-empty"></i> Bier</h3>
+                        <div class="price-row price-head"><span></span><span>0,2 l</span><span>0,3 l</span><span>0,5 l</span></div>
+                        <div class="price-row"><span class="drink-name">Heineken</span><span class="drink-price">€ 3,00</span><span class="drink-price">€ 4,10</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Radler</span><span class="drink-price"></span><span class="drink-price">€ 4,10</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Weizenbier</span><span class="drink-price"></span><span class="drink-price">€ 4,30</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Zipfer Alkoholfrei</span><span class="drink-price"></span><span class="drink-price">€ 4,10</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Corona Extra</span><span class="drink-price"></span><span class="drink-price">€ 5,20</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Desperados</span><span class="drink-price"></span><span class="drink-price">€ 5,20</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Soda Radler</span><span class="drink-price"></span><span class="drink-price">€ 4,10</span><span class="drink-price">€ 4,80</span></div>
+                    </div>
+                    <div class="drink-card cols-2">
+                        <h3><i class="fas fa-wine-glass"></i> Weißwein</h3>
+                        <div class="price-row price-head"><span></span><span>1/4</span><span>1/8</span></div>
+                        <div class="price-row"><span class="drink-name">Grüner Veltliner</span><span class="drink-price"></span><span class="drink-price">€ 3,80</span></div>
+                        <div class="price-row"><span class="drink-name">Gespritzter</span><span class="drink-price">€ 4,10</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Gespritzter (süß)</span><span class="drink-price">€ 4,60</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Cappy Weiß</span><span class="drink-price">€ 4,60</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Aperol Spritzer</span><span class="drink-price">€ 5,20</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Aperol Prosecco</span><span class="drink-price">€ 6,80</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Hugo</span><span class="drink-price">€ 6,50</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Chardonnay</span><span class="drink-price"></span><span class="drink-price">€ 4,60</span></div>
+                        <div class="price-row"><span class="drink-name">Cuvée Wagram</span><span class="drink-price"></span><span class="drink-price">€ 4,60</span></div>
+                    </div>
+                    <div class="drink-card cols-2">
+                        <h3><i class="fas fa-wine-glass"></i> Rotwein</h3>
+                        <div class="price-row price-head"><span></span><span>1/4</span><span>1/8</span></div>
+                        <div class="price-row"><span class="drink-name">Zweigelt Classic</span><span class="drink-price"></span><span class="drink-price">€ 4,40</span></div>
+                        <div class="price-row"><span class="drink-name">Gespritzter Rot</span><span class="drink-price">€ 4,10</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Cola Rot</span><span class="drink-price">€ 4,60</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Rot Gespritzter (süß)</span><span class="drink-price">€ 4,60</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Merlot</span><span class="drink-price"></span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Cabernet Sauvignon</span><span class="drink-price"></span><span class="drink-price">€ 5,20</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-wine-glass"></i> Spritzer</h3>
+                        <div class="price-row price-head"><span></span><span>1/4</span></div>
+                        <div class="price-row"><span class="drink-name">Veilchen Spritzer</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Kiwi Spritzer</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Lillet Spritzer</span><span class="drink-price">€ 6,50</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-champagne-glasses"></i> Sekt, Prosecco</h3>
+                        <div class="price-row"><span class="drink-name">Schlumberger Sparkling<small>0,75 l</small></span><span class="drink-price">€ 39,00</span></div>
+                        <div class="price-row"><span class="drink-name">Prosecco<small>0,75 l</small></span><span class="drink-price">€ 24,00</span></div>
+                        <div class="price-row"><span class="drink-name">Glas Prosecco<small>0,1 l</small></span><span class="drink-price">€ 4,50</span></div>
+                        <div class="price-row"><span class="drink-name">Piccolo Sekt Flasche<small>0,20 l</small></span><span class="drink-price">€ 10,80</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-martini-glass"></i> Aperitifs</h3>
+                        <div class="price-row price-head"><span></span><span>4 cl</span></div>
+                        <div class="price-row"><span class="drink-name">Campari</span><span class="drink-price">€ 4,20</span></div>
+                        <div class="price-row"><span class="drink-name">Campari Orange</span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Campari Soda</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Martini Bianco</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Martini Dry</span><span class="drink-price">€ 4,80</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-whiskey-glass"></i> Spirituosen</h3>
+                        <div class="price-row price-head"><span></span><span>2 cl</span></div>
+                        <div class="price-row"><span class="drink-name">Bacardi</span><span class="drink-price">€ 4,20</span></div>
+                        <div class="price-row"><span class="drink-name">Bacardi Cola</span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Bacardi Orange</span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Wodka</span><span class="drink-price">€ 4,20</span></div>
+                        <div class="price-row"><span class="drink-name">Wodka Orange</span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Wodka Red Bull<small>Red Bull Dose</small></span><span class="drink-price">€ 6,80</span></div>
+                        <div class="price-row"><span class="drink-name">Wodka Lemon<small>Bitter Lemon Flasche</small></span><span class="drink-price">€ 6,50</span></div>
+                        <div class="price-row"><span class="drink-name">Gin Tonic<small>Tonic Water Flasche</small></span><span class="drink-price">€ 6,50</span></div>
+                        <div class="price-row"><span class="drink-name">Jack Daniel's</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Jack Daniel's Cola</span><span class="drink-price">€ 5,80</span></div>
+                        <div class="price-row"><span class="drink-name">Jack Daniel's Red Bull<small>Red Bull Dose</small></span><span class="drink-price">€ 6,90</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-whiskey-glass"></i> Bitter &amp; Liköre</h3>
+                        <div class="price-row price-head"><span></span><span>2 cl</span></div>
+                        <div class="price-row"><span class="drink-name">Ramazzotti</span><span class="drink-price">€ 3,60</span></div>
+                        <div class="price-row"><span class="drink-name">Averna</span><span class="drink-price">€ 3,60</span></div>
+                        <div class="price-row"><span class="drink-name">Fernet Branca</span><span class="drink-price">€ 3,60</span></div>
+                        <div class="price-row"><span class="drink-name">Liköre</span><span class="drink-price">€ 3,60</span></div>
+                        <div class="price-row"><span class="drink-name">Baileys Irish Cream</span><span class="drink-price">€ 3,60</span></div>
+                        <div class="price-row"><span class="drink-name">Amaretto</span><span class="drink-price">€ 3,60</span></div>
+                        <div class="price-row"><span class="drink-name">Kahlua</span><span class="drink-price">€ 3,60</span></div>
+                    </div>
+                    <div class="drink-card cols-1">
+                        <h3><i class="fas fa-whiskey-glass"></i> Schnaps &amp; Tequila</h3>
+                        <div class="price-row price-head"><span></span><span>2 cl</span></div>
+                        <div class="price-row"><span class="drink-name">Tequila Sierra</span><span class="drink-price">€ 3,30</span></div>
+                        <div class="price-row"><span class="drink-name">Tequila Sierra Silver</span><span class="drink-price">€ 3,30</span></div>
+                        <div class="price-row"><span class="drink-name">Olmeca Gold</span><span class="drink-price">€ 3,30</span></div>
+                        <div class="price-row"><span class="drink-name">Olmeca Silver</span><span class="drink-price">€ 3,30</span></div>
+                        <div class="price-row"><span class="drink-name">José Cuervo Especial</span><span class="drink-price">€ 3,30</span></div>
+                        <div class="price-row"><span class="drink-name">Marillenschnaps</span><span class="drink-price">€ 3,30</span></div>
+                    </div>
+                    <div class="drink-card cols-2">
+                        <h3><i class="fas fa-bottle-water"></i> Alkoholfreie Getränke</h3>
+                        <div class="price-row price-head"><span></span><span>0,3 l</span><span>0,5 l</span></div>
+                        <div class="price-row"><span class="drink-name">Coca-Cola</span><span class="drink-price">€ 3,90</span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Fanta</span><span class="drink-price">€ 3,90</span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Almdudler Flasche</span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Sprite Flasche</span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Spezi</span><span class="drink-price">€ 3,90</span><span class="drink-price">€ 5,20</span></div>
+                        <div class="price-row"><span class="drink-name">Cola, Fanta, Almdudler, Sprite<small>gespritzt mit Leitungswasser</small></span><span class="drink-price">€ 3,60</span><span class="drink-price">€ 4,40</span></div>
+                        <div class="price-row"><span class="drink-name">Cola, Fanta, Almdudler, Sprite<small>gespritzt mit Soda</small></span><span class="drink-price">€ 3,80</span><span class="drink-price">€ 4,60</span></div>
+                        <div class="price-row"><span class="drink-name">Cola Zero Flasche</span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Mineral still Flasche</span><span class="drink-price">€ 3,50</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Mineral prickelnd Flasche</span><span class="drink-price">€ 3,50</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Sodawasser</span><span class="drink-price">€ 2,80</span><span class="drink-price">€ 3,50</span></div>
+                        <div class="price-row"><span class="drink-name">Sodawasser mit Zitrone</span><span class="drink-price">€ 3,20</span><span class="drink-price">€ 3,90</span></div>
+                        <div class="price-row"><span class="drink-name">Apfelsaft pur<small>1/4 l</small></span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Apfel Gespritzter</span><span class="drink-price">€ 3,80</span><span class="drink-price">€ 4,60</span></div>
+                        <div class="price-row"><span class="drink-name">Orangensaft pur<small>1/4 l</small></span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Orangensaft Gespritzter</span><span class="drink-price">€ 3,80</span><span class="drink-price">€ 4,60</span></div>
+                        <div class="price-row"><span class="drink-name">Orangen-/Apfelsaft mit Leitungswasser</span><span class="drink-price">€ 3,80</span><span class="drink-price">€ 4,60</span></div>
+                        <div class="price-row"><span class="drink-name">Pago pur<small>0,2 l Flasche</small></span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Pago mit Leitungswasser</span><span class="drink-price">€ 4,00</span><span class="drink-price">€ 4,50</span></div>
+                        <div class="price-row"><span class="drink-name">Pago Gespritzter<small>Erdbeere, ACE, Marille, Mango, Johannisbeere</small></span><span class="drink-price">€ 4,20</span><span class="drink-price">€ 4,80</span></div>
+                        <div class="price-row"><span class="drink-name">Eistee<small>Pfirsich / Zitrone</small></span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Schweppes<small>0,2 l Flasche – Bitter Lemon, Tonic Water oder Ginger Ale</small></span><span class="drink-price">€ 3,90</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Red Bull<small>0,25 l Dose</small></span><span class="drink-price">€ 4,50</span><span class="drink-price"></span></div>
+                        <div class="price-row"><span class="drink-name">Leitungswasser</span><span class="drink-price">€ 1,20</span><span class="drink-price">€ 1,80</span></div>
+                        <div class="price-row"><span class="drink-name">Leitungswasser mit Zitrone</span><span class="drink-price">€ 1,60</span><span class="drink-price">€ 2,20</span></div>
+                        <div class="price-row"><span class="drink-name">Holunderwasser</span><span class="drink-price">€ 2,50</span><span class="drink-price">€ 3,50</span></div>
                     </div>
                 </div>
             </div>
-
-            <!-- ---- GETRÄNKE & COCKTAILS ---- -->
-            <div class="menu-category" id="getraenke">
-                <h2 class="menu-category-title">Getränke &amp; Cocktails · Bebidas</h2>
-                <p class="menu-category-desc">Von klassischen Margaritas bis zu feinen Tequila-Sorten – für jeden Geschmack das Richtige.</p>
-
-                <h3 style="font-family:var(--font-heading);color:var(--primary);margin-bottom:1.25rem;font-size:1.2rem;">
-                    <i class="fas fa-cocktail"></i> &nbsp;Signature Cocktails
-                </h3>
-                <div class="drinks-grid" style="margin-bottom:3rem;">
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[COCKTAIL NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung – Zutaten und Besonderheit des Cocktails]</p>
-                        <span class="menu-badge badge-fav">Signature</span>
-                    </div>
-
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[COCKTAIL NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung – Zutaten und Besonderheit des Cocktails]</p>
-                    </div>
-
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[COCKTAIL NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung – Zutaten und Besonderheit des Cocktails]</p>
-                        <span class="menu-badge badge-fav">Bestseller</span>
-                    </div>
-
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[COCKTAIL NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung – Zutaten und Besonderheit des Cocktails]</p>
-                    </div>
+            <!-- ---- ALLERGENE ---- -->
+            <div class="menu-category" id="allergene">
+                <h2 class="menu-category-title">Allergeninformation</h2>
+                <p class="menu-category-desc">Die Buchstaben hinter den Gerichten kennzeichnen die 14 Hauptallergene gemäß den gesetzlichen Vorschriften.</p>
+                <div class="allergen-grid">
+                    <div class="allergen-item"><span class="allergen-letter">A</span>Glutenhaltiges Getreide</div>
+                    <div class="allergen-item"><span class="allergen-letter">B</span>Krebstiere</div>
+                    <div class="allergen-item"><span class="allergen-letter">C</span>Eier</div>
+                    <div class="allergen-item"><span class="allergen-letter">D</span>Fisch</div>
+                    <div class="allergen-item"><span class="allergen-letter">E</span>Erdnüsse</div>
+                    <div class="allergen-item"><span class="allergen-letter">F</span>Soja</div>
+                    <div class="allergen-item"><span class="allergen-letter">G</span>Milch / Laktose</div>
+                    <div class="allergen-item"><span class="allergen-letter">H</span>Schalenfrüchte (Nüsse)</div>
+                    <div class="allergen-item"><span class="allergen-letter">L</span>Sellerie</div>
+                    <div class="allergen-item"><span class="allergen-letter">M</span>Senf</div>
+                    <div class="allergen-item"><span class="allergen-letter">N</span>Sesam</div>
+                    <div class="allergen-item"><span class="allergen-letter">O</span>Schwefeldioxid / Sulfite</div>
+                    <div class="allergen-item"><span class="allergen-letter">P</span>Lupinen</div>
+                    <div class="allergen-item"><span class="allergen-letter">R</span>Weichtiere</div>
                 </div>
-
-                <h3 style="font-family:var(--font-heading);color:var(--primary);margin-bottom:1.25rem;font-size:1.2rem;">
-                    <i class="fas fa-wine-glass-alt"></i> &nbsp;Tequila-Auswahl
-                </h3>
-                <div class="drinks-grid" style="margin-bottom:3rem;">
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[TEQUILA NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Reife, Herkunft, Geschmacksnoten]</p>
-                    </div>
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[TEQUILA NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Reife, Herkunft, Geschmacksnoten]</p>
-                    </div>
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[TEQUILA NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Reife, Herkunft, Geschmacksnoten]</p>
-                    </div>
-                </div>
-
-                <h3 style="font-family:var(--font-heading);color:var(--primary);margin-bottom:1.25rem;font-size:1.2rem;">
-                    <i class="fas fa-mug-hot"></i> &nbsp;Alkoholfreie Getränke
-                </h3>
-                <div class="drinks-grid">
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[GETRÄNK NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung]</p>
-                    </div>
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[GETRÄNK NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung]</p>
-                    </div>
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[GETRÄNK NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung]</p>
-                    </div>
-                    <div class="drink-item">
-                        <div style="display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.35rem;">
-                            <span class="drink-name">[GETRÄNK NAME]</span>
-                            <span class="drink-price">[€ X,XX]</span>
-                        </div>
-                        <p class="drink-desc">[Beschreibung]</p>
-                    </div>
-                </div>
+                <ul class="allergen-disclaimer">
+                    <li>Eine Nennung erfolgt, wenn die bezeichneten Stoffe oder daraus hergestellte Erzeugnisse als Zutat im Endprodukt enthalten sind.</li>
+                    <li>Es gibt darüber hinaus noch andere Stoffe, die Lebensmittelallergien oder -unverträglichkeiten auslösen können.</li>
+                    <li>Trotz sorgfältiger Herstellung unserer Gerichte können neben den gekennzeichneten Zutaten Spuren anderer Stoffe enthalten sein, die im Produktionsprozess in der Küche verwendet werden.</li>
+                </ul>
             </div>
 
         </div>
@@ -589,11 +1191,11 @@
                 <div class="footer-section">
                     <h4>Öffnungszeiten</h4>
                     <div class="hours-list">
-                        <div class="hours-item"><span>Montag</span><span>[GESCHLOSSEN]</span></div>
-                        <div class="hours-item"><span>Di – Do</span><span>[XX:XX – XX:XX]</span></div>
-                        <div class="hours-item"><span>Fr – Sa</span><span>[XX:XX – XX:XX]</span></div>
-                        <div class="hours-item"><span>Sonntag</span><span>[XX:XX – XX:XX]</span></div>
+                        <div class="hours-item"><span>Mo – Mi</span><span>10:00 – 20:00</span></div>
+                        <div class="hours-item"><span>Do – Sa</span><span>10:00 – 22:00</span></div>
+                        <div class="hours-item"><span>So &amp; Feiertage</span><span>Geschlossen</span></div>
                     </div>
+                </div>
                 </div>
                 <div class="footer-section">
                     <h4>Kontakt</h4>
@@ -604,7 +1206,7 @@
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-phone"></i>
-                            <a href="tel:[TELEFON]">[TELEFONNUMMER]</a>
+                            <a href="tel:+49722961882">07229 / 61 882</a>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-envelope"></i>
